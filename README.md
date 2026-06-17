@@ -1,3 +1,8 @@
+About
+Jarvis Lite v2.0 is an intelligent AI Personal Life Manager designed to help users organize their day, prioritize tasks, and take clear, actionable steps toward their goals. It focuses on simplicity, productivity, and balance by turning complex plans into practical actions while adapting to the user’s energy, mood, and deadlines.
+
+
+
 <div align="center">
 <img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
 </div>
